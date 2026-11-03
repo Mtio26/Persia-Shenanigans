@@ -7520,11 +7520,6 @@ add_namespace = JAP_tokugawa_shogunate
 					value = RUS.id
 					tooltip = DIPLOMACY_SET_MOST_FAVOURABLE_tt
 				}
-				diplomatic_relation = {
-					country = RUS
-					relation = docking_rights
-					active = yes
-				}
 				RUS = {
 					give_guarantee = TSH
 				}

@@ -1307,6 +1307,23 @@ spriteTypes = {
 		texturefile = "gfx/texticons/white_dot.dds"
 		legacy_lazy_load = no
 	}
+
+	corneredTileSpriteType = {
+		name = "GFX_focus_minimap_border"
+		size = { x = 28 y = 28 }
+		textureFile = "gfx/minimap/focus_minimap_border.dds"
+		borderSize = { x = 12 y = 12 }
+		tilingCenter = no
+		alwaystransparent = yes
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_focus_minimap_bg"
+		size = { x = 256 y = 256 }
+		textureFile = "gfx/minimap/focus_minimap_bg.dds"
+		tilingCenter = yes
+	}
+
 	spriteType = {
 		name = "GFX_market_subsidy_small_texticon"
 		texturefile = "gfx/texticons/market_subsidy_small_texticon.dds"
@@ -3736,6 +3753,84 @@ spriteTypes = {
 		name = "GFX_unit_category_special_forces_icon_small"
 		texturefile = "gfx/texticons/unit_category_special_forces_icon_small.dds"
 		legacy_lazy_load = no
+	}
+
+
+	SpriteType = {
+		name = "GFX_unit_category_army_icon_small"
+		texturefile = "gfx/texticons/unit_line_infantry_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_front_line_icon_small"
+		texturefile = "gfx/texticons/unit_line_infantry_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_ranged_cavalry_icon_small"
+		texturefile = "gfx/texticons/unit_dragoon_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_all_armor_icon_small"
+		texturefile = "gfx/texticons/unit_light_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_tanks_icon_small"
+		texturefile = "gfx/texticons/unit_light_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_armor_train_icon_small"
+		texturefile = "gfx/texticons/unit_armor_train_company_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_siege_icon_small"
+		texturefile = "gfx/texticons/unit_armor_train_company_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_line_artillery_icon_small"
+		texturefile = "gfx/texticons/unit_artillery_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_field_gun_icon_small"
+		texturefile = "gfx/texticons/unit_cannon_artillery_towed_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_support_battalions_icon_small"
+		texturefile = "gfx/texticons/support_engineer_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	SpriteType = {
+		name = "GFX_unit_category_divisional_support_battalions_icon_small"
+		texturefile = "gfx/texticons/support_engineer_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
 	}
 
 

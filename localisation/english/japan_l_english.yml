@@ -1266,7 +1266,6 @@ JAP_tokugawa_shogunate.80.t: "Opium in our docks?!"
 JAP_tokugawa_shogunate.80.d: "The recent Amity Treaties have brought many foreign merchants and diplomats onto our shore. While some have genuine interest in discovering our culture, most are rather looking to exploit our markets. This morning, we uncovered a merchant ship in Edo Harbor unloaded crates of Opium, a sure sign of things to come."
 JAP_tokugawa_shogunate.80.a: "Demand them to stop!"
 JAP_tokugawa_shogunate.80.b: "These foreigners!"
-JAP_tokugawa_shogunate.80.b: "They will regret this"
 # 81 hidden
 # 82 hidden
 JAP_tokugawa_shogunate.83.t: "Opium Shipments at [FROM.GetName]"
@@ -1685,6 +1684,9 @@ JAP_imperial.32.b: "Press the Attack"
 JAP_imperial.33.t: "Chinese Indemnities"
 JAP_imperial.33.d: "The Chinese have agreed to pay indemnities for the losses suffered by our forces during the expedition. It is hardly enough to account for the lives lost, but it is better than nothing."
 JAP_imperial.33.a: "Pity Money"
+JAP_imperial.34.t: "Japanese Victory in Formosa"
+JAP_imperial.34.d: "Our expedition has pervailed on the island of Formosa, establishing Japanese control off the coast of mainland China. We must establish a strong settlment and ensure our hold is firm. Though just one small step, this will be the strike that lights an everburning fire in the East, one that the nation of the sun will rise from."
+JAP_imperial.34.a: "Banzai!"
 
 
 # INDUSTRIAL EVENTS ##

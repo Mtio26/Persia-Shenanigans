@@ -1138,6 +1138,13 @@ country_event = {
 			idea = Iwakura
 			days = 730
 		}
+		hidden_effect = {
+			set_country_flag = {
+				flag = iwakura_days_remaining
+				days = 730
+				value = 1
+			}
+		}
 	}
 }
 ### Japanese Political Start
@@ -1188,6 +1195,13 @@ country_event = {
 		add_timed_idea = {
 			idea = Iwakura
 			days = 547
+		}
+		hidden_effect = {
+			set_country_flag = {
+				flag = iwakura_days_remaining
+				days = 547
+				value = 1
+			}
 		}
 	}
 }
@@ -1977,6 +1991,27 @@ country_event = { # Chinese agree to pay SOME indemnities for our losses
 		name = JAP_imperial.33.a
 		set_temp_variable = { money_to_gain = 370 }
 		add_money_with_tooltip_effect = yes
+	}
+}
+
+country_event = { # Japanese Victory
+	id = JAP_imperial.34
+	title = JAP_imperial.34.t
+	desc = JAP_imperial.34.d
+	picture = GFX_
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = JAP_imperial.34.a
+		1221 = {
+			set_compliance = 20
+		}
+		1228 = {
+			set_compliance = 20
+		}
+		595 = {
+			set_compliance = 20
+		}
 	}
 }
 

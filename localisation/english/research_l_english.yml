@@ -14,6 +14,8 @@
  RESEARCH_NO_RESEARCH: "Unused"
  RESEARCH_RESEARCH: "Research"
  RESEARCH_TAB_SLOTS: "Research Slots"
+ RESEARCH_FOLDER_TAB_CYCLE_TOOLTIP: "£GFX_tab : Cycle to the next tab.\n£GFX_shift  + £GFX_tab : Cycle to the previous tab."
+ RESEARCH_FOLDER_TAB_KEY_TOOLTIP: "£GFX_$KEY$ : Jump to this tab."
  RESEARCH_DONE: "Researched"
  RESEARCH_TIME_TO_COMPLETE: "Research time: $TIME|H$"
  RESEARCH_IDEA_BONUS_ENTRY: "$IDEA$: $FACTOR|G=0%$"
@@ -4428,10 +4430,6 @@
  tech_carolean_speed_desc: "Tighter drill and rapid maneuver allow Carolean-style formations to close distance quickly and exploit breakthroughs before the enemy can recover."
  tech_carolean_shock: "Carolean Shock Tactics"
  tech_carolean_shock_desc: "A doctrine centered on disciplined advance and sudden close assault seeks to break enemy cohesion through concentrated offensive action."
- MNT_mountains_are_like_the_air_we_breathe1: "Mountains Are Like the Air We Breathe I"
- MNT_mountains_are_like_the_air_we_breathe1_desc: "Extensive experience in steep and broken terrain teaches our infantry to move, fight, and sustain themselves more effectively in hills and mountains."
- MNT_mountains_are_like_the_air_we_breathe2: "Mountains Are Like the Air We Breathe II"
- MNT_mountains_are_like_the_air_we_breathe2_desc: "Further specialization in mountain warfare improves movement and combat performance in terrain that would severely hinder less experienced troops."
 
  # Naval
  tech_naval_mtg_1922_monitor: "1922 Monitor"
